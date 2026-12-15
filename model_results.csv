@@ -1,4 +1,4 @@
 ,RMSE,MAE,R2
-RandomForest,0.91,0.23,1.0
-GradientBoosting,0.8,0.58,1.0
-LightGBM,1.0,0.42,0.999
+RandomForest,0.99,0.24,0.999
+GradientBoosting,0.81,0.58,1.0
+LightGBM,1.01,0.43,0.999
